@@ -1,7 +1,3 @@
--- Домашнее задание 4. Data Definition Language (DDL)
--- alter_northwind.sql — изменение схемы базы данных northwind
--- Подключение: psql -U postgres -d northwind (или Query Tool в pgAdmin)
-
 -- ============================================================
 -- 1. Добавить ограничение на поле unit_price таблицы products
 --    (цена должна быть больше 0)
